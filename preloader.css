@@ -1,0 +1,23 @@
+/* Заставка BOREALIS – общая для всех страниц (те же правила, что в style.css) */
+:root { --text-muted: #8E9BAE; --ease-lux: cubic-bezier(0.16, 1, 0.3, 1); }
+.preloader { position: fixed; inset: 0; background: var(--dark); z-index: 9999; display: flex; align-items: center; justify-content: center; transition: opacity 0.8s var(--ease-lux), visibility 0.8s; }
+.preloader { background: transparent; transition: visibility 0s 1.2s; }
+.preloader.is-done { opacity: 1; visibility: hidden; }
+.pl-curtain { position: absolute; top: 0; bottom: 0; width: 50.2%; background: var(--dark); z-index: 1; transition: transform 0.95s var(--ease-lux); }
+.pl-l { left: 0; } .pl-r { right: 0; }
+.pl-l::after, .pl-r::after { content: ''; position: absolute; top: 0; bottom: 0; width: 1px; background: var(--accent); opacity: 0.5; }
+.pl-l::after { right: 0; } .pl-r::after { left: 0; }
+.preloader.is-done .pl-l { transform: translateX(-101%); }
+.preloader.is-done .pl-r { transform: translateX(101%); }
+.pl-flash { position: absolute; inset: 0; z-index: 3; background: var(--light); opacity: 0; pointer-events: none; }
+.preloader.is-flash .pl-flash { animation: plFlash 0.6s ease-out; }
+@keyframes plFlash { 0% { opacity: 0; } 12% { opacity: 0.9; } 100% { opacity: 0; } }
+.pl-stage { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; padding: 4vh 5vw 5vh; transition: opacity 0.45s ease; }
+.preloader.is-done .pl-stage { opacity: 0; }
+.pl-top, .pl-bottom { display: flex; justify-content: space-between; align-items: flex-end; font: 400 11px 'IBM Plex Mono', monospace; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); }
+.pl-word { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; overflow: hidden; padding: 0.12em 0.04em; font: 900 clamp(2.4rem, 10vw, 9rem)/1 'Unbounded', sans-serif; letter-spacing: -0.03em; color: var(--light); }
+.pl-word i { position: relative; font-style: normal; display: inline-block; opacity: 0; animation: plType 1ms steps(1, end) calc(var(--d) * 75ms + 150ms) forwards; }
+@keyframes plType { to { opacity: 1; } }
+.pl-bar { display: none; }
+.pl-progress { height: 100%; width: 0; background: var(--accent); transition: width 0.12s linear; }
+@media (max-width: 760px) { .pl-word { font-size: clamp(2rem, 11.5vw, 5rem); } }

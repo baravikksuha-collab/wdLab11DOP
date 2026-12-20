@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>BOREALIS – Вопросы</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extras.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <noscript><style>.preloader{display:none}</style></noscript>
+</head>
+<body class="faq-page">
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="pl-curtain pl-l"></div>
+        <div class="pl-curtain pl-r"></div>
+        <div class="pl-flash"></div>
+        <div class="pl-stage">
+            <div class="pl-word" aria-label="BOREALIS"><i style="--d:0">B</i><i style="--d:1">O</i><i style="--d:2">R</i><i style="--d:3">E</i><i style="--d:4">A</i><i style="--d:5">L</i><i style="--d:6">I</i><i style="--d:7">S</i></div>
+            <div class="pl-bar" aria-hidden="true"><div class="pl-progress" id="progress"></div></div>
+        </div>
+    </div>
+
+
+    <header class="sb" id="sb">
+        <div class="sb-in">
+            <a class="sb-brand" href="index.html#top">BOREALIS<sup>®</sup></a>
+            <button class="sb-toggle" id="sbToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="sbNav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="sb-nav" id="sbNav" aria-label="Меню сайта">
+                <a href="index.html#top" class="sb-link"><i>01</i>Главная</a>
+                <a href="index.html#cases" class="sb-link"><i>02</i>Кейсы</a>
+                <a href="index.html#technologies" class="sb-link"><i>03</i>Технологии</a>
+                <a href="compare.html" class="sb-link"><i>04</i>До и после</a>
+                <a href="faq.html" class="sb-link is-current" aria-current="page"><i>05</i>Вопросы</a>
+                <a href="portfolio.html" class="sb-link"><i>06</i>Портфолио</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- МОДАЛЬНОЕ ОКНО -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#" class="modal-close">&times;</a>
+            <h3 class="modal-title">Обратная связь</h3>
+            <p class="modal-subtitle">Расскажите о проекте или оставьте отзыв – отвечу в течение 24 часов</p>
+
+            <form action="https://forminit.com/f/gx9c8bw1zgy" method="POST" class="contact-form" id="contactForm">
+                <div class="input-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Иван Иванов" autocomplete="name" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Телефон или Telegram</label>
+                    <input type="text" id="phone" name="contact" placeholder="+375 (29) 123-45-67" autocomplete="tel" required>
+                </div>
+                <div class="input-group">
+                    <label for="message">Сообщение или отзыв</label>
+                    <textarea id="message" name="message" rows="3" placeholder="Хочу крутой сайт для… или: спасибо, всё отлично!"></textarea>
+                </div>
+                <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
+                <button type="submit" class="submit-btn">
+                    <span>Отправить заявку</span>
+                </button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="modal-footer">
+                <span>Или напишите мне напрямую:</span>
+                <a href="https://t.me/kseeny" target="_blank">Ксения / tg @kseeny</a>
+            </div>
+        </div>
+    </div>
+
+
+    <main class="extras-wrap">
+        <section class="xs" id="faq">
+            <h2 class="xs-title">Отвечаем заранее</h2>
+            <div class="faq-v1">
+                <div class="pc" data-chat>
+                    <div class="pc-top">
+                        <span class="pc-dots"><i></i><i></i><i></i></span>
+                        <span class="pc-title">BOREALIS – терминал</span>
+                        <span class="pc-status">online</span>
+                    </div>
+                    <div class="pc-screen">
+                        <div class="tg-head">
+                            <span class="tg-ava">B</span>
+                            <span class="tg-who"><b>BOREALIS</b><small>студия · онлайн</small></span>
+                        </div>
+                        <div class="tg-log" role="log" aria-live="polite"></div>
+                        <div class="tg-quick"></div>
+                    </div>
+                    <div class="pc-stand"><i></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="xs calc" id="calc">
+            <h2 class="xs-title">Посчитайте проект</h2>
+            <div class="pc calc-card" id="calc-app">
+                <div class="pc-top">
+                    <span class="pc-dots"><i></i><i></i><i></i></span>
+                    <span class="pc-title">BOREALIS – калькулятор</span>
+                    <span class="pc-status">live</span>
+                </div>
+                <div class="calc-body">
+                    <div class="calc-controls">
+                        <fieldset class="calc-group">
+                            <legend>Что делаем</legend>
+                            <div class="calc-types">
+                                <label class="calc-type"><input type="radio" name="ctype" value="site" checked><span><b>Сайт-визитка</b><small>от 300 €</small></span></label>
+                                <label class="calc-type"><input type="radio" name="ctype" value="shop"><span><b>Интернет-магазин</b><small>от 900 €</small></span></label>
+                                <label class="calc-type"><input type="radio" name="ctype" value="app"><span><b>Приложение</b><small>считаем отдельно</small></span></label>
+                            </div>
+                        </fieldset>
+
+                        <div class="calc-group">
+                            <div class="calc-line"><span id="calc-pages-label">Страниц</span><output id="calc-pages-val" for="calc-pages">5</output></div>
+                            <div id="calc-pages" aria-labelledby="calc-pages-label"></div>
+                            <p class="calc-hint" id="calc-pages-hint"></p>
+                        </div>
+
+                        <fieldset class="calc-group">
+                            <legend>Что добавить</legend>
+                            <label class="calc-check"><input type="checkbox" data-price="150" data-label="Анимации"><span>Анимации и эффекты</span><em>+150 €</em></label>
+                            <label class="calc-check"><input type="checkbox" data-price="250" data-label="Админка" data-weeks="1"><span>Админка для правки контента</span><em>+250 €</em></label>
+                            <label class="calc-check"><input type="checkbox" data-price="120" data-label="SEO"><span>Базовое SEO</span><em>+120 €</em></label>
+                            <label class="calc-check"><input type="checkbox" data-price="100" data-label="Тексты"><span>Тексты от копирайтера</span><em>+100 €</em></label>
+                            <label class="calc-check" data-only="shop app"><input type="checkbox" data-price="200" data-label="Онлайн-оплата"><span>Онлайн-оплата</span><em>+200 €</em></label>
+                        </fieldset>
+
+                        <label class="calc-check calc-rush"><input type="checkbox" id="calc-rush"><span>Нужно срочно, до месяца</span><em>+30 %</em></label>
+                    </div>
+
+                    <aside class="calc-result" aria-live="polite">
+                        <p class="calc-cap">Ориентировочная стоимость</p>
+                        <p class="calc-price"><span id="calc-price">300</span><small> €</small></p>
+                        <p class="calc-term">Срок: <b id="calc-term">2–3 недели</b></p>
+                        <ul class="calc-list" id="calc-list"></ul>
+                        <p class="calc-note">Точную цену называю после брифа и до начала работы.</p>
+                        <a href="#contact-modal" class="calc-cta">Обсудить проект</a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="sf">
+        <div class="sf-in">
+            <a class="sf-logo" href="index.html#top">BOREALIS<sup>®</sup></a>
+            <div class="sf-right">
+                <a class="sf-pill" href="#contact-modal">Оставить отзыв</a>
+                <a class="sf-pill" href="https://t.me/kseeny" target="_blank" rel="noopener">Telegram / @kseeny</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+    <script src="nav.js"></script>
+    <script src="script.js"></script>
+    <script src="calc.js"></script>
+    <script src="extras.js" defer></script>
+</body>
+</html>
